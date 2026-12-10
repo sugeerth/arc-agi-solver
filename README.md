@@ -2,6 +2,9 @@
 
 An agentic program-synthesis framework for [ARC-AGI](https://github.com/fchollet/ARC-AGI): parallel LLM coding agents write Python `solve()` programs per task, and a sandboxed verifier accepts a solution only if it reproduces **every** training pair and the held-out test output. The result: **22 of 23 attempted eval tasks solved**, where small zero-shot LLMs solve **0**.
 
+<p align="center"><a href="https://sugeerth.github.io/arc-agi-solver/"><img src=".github/demo.png" alt="ARC-AGI Agentic Solver live page: 22 of 23 attempted tasks solved, in-browser orchestrator" width="880"></a></p>
+<p align="center"><b><a href="https://sugeerth.github.io/arc-agi-solver/">Run the agents free in your browser →</a></b></p>
+
 ## Headline results
 
 All numbers below come directly from the result artifacts committed in [`laptop_baseline/`](laptop_baseline/) — open the JSON files to audit them.
